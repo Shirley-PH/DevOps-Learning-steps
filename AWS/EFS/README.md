@@ -35,7 +35,7 @@ instances or containers increases or decreases, the storage remains available
 as a centralized, elastic file system.
 
 ```text
-[ Users / Load Balancer ]
+[ Usuarios / Balanceador ]
                                    │
                  ┌─────────────────┴─────────────────┐
                  ▼                                   ▼
@@ -43,7 +43,7 @@ as a centralized, elastic file system.
          │     AZ-1      │                   │     AZ-2      │
          │  ┌─────────┐  │                   │  ┌─────────┐  │
          │  │ EC2 /   │  │                   │  │ EC2 /   │  │
-         │  │ Container│  │                   │  │ Container│  │
+         │  │ Conten. │  │                   │  │ Conten. │  │
          │  └────┬────┘  │                   │  └────┬────┘  │
          │       │       │                   │       │       │
          │  ┌────▼────┐  │                   │  ┌────▼────┐  │
@@ -54,8 +54,8 @@ as a centralized, elastic file system.
                  └─────────────────┬─────────────────┘
                                    ▼
                  ┌───────────────────────────────────┐
-                 │      Amazon EFS (Shared NFS)      │
-                 │  /data  ──▶  files, assets...      │
-                 │  Automatic scaling + Encryption   │
+                 │     Amazon EFS (NFS Compartido)   │
+                 │  /data  ──▶  archivos, assets...  │
+                 │  Escala automáticamente + Cifrado │
                  └───────────────────────────────────┘
 ```
